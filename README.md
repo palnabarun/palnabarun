@@ -1,19 +1,29 @@
 # Hi, I'm Nabarun Pal
 
-I'm a Principal Software Engineer at [Broadcom](https://www.broadcom.com/), where I work on the Kubernetes distribution for vSphere Kubernetes Service. I focus on how it performs at scale and how we bring new Kubernetes features to our users.
+I'm a Principal Software Engineer at [Broadcom](https://www.broadcom.com/), working on Kubernetes distributions, scalability, and workload resilience.
 
-## Open source
+I build distributed systems and help build the communities that sustain them.
+
+### Open source
 
 I'm a Kubernetes maintainer and have been contributing to the project since 2019.
 
-- I co-organize the [Workload Conformance Working Group](https://www.kubernetes.dev/community/community-groups/wg/workload-conformance/). We're defining how workloads should behave on Kubernetes and building tools to verify that behavior.
-- I chair [SIG Contributor Experience](https://github.com/kubernetes/community/tree/master/sig-contributor-experience), where we help people get started and grow as Kubernetes contributors.
-- I'm a technical lead for [CNCF TAG Operational Resilience](https://github.com/cncf/toc/tree/main/tags/tag-operational-resilience#tech-leads).
+- Chair, [Kubernetes SIG Contributor Experience](https://github.com/kubernetes/community/tree/master/sig-contributor-experience)
+- Co-organizer, [Kubernetes WG Workload Conformance](https://www.kubernetes.dev/community/community-groups/wg/workload-conformance/)
+- Technical Lead, [CNCF TAG Operational Resilience](https://github.com/cncf/toc/tree/main/tags/tag-operational-resilience)
+- Emeritus member, [Kubernetes Steering Committee](https://github.com/kubernetes/steering)
 
-I'm an emeritus member of the [Kubernetes Steering Committee](https://github.com/kubernetes/steering). I also led the Kubernetes v1.21 release and chaired [PyCon India 2025](https://in.pycon.org/2025/).
+Previously, I led the Kubernetes v1.21 release and chaired PyCon India 2025.
 
-## Beyond code
+### What I'm interested in
 
-I [speak at conferences](https://nabarun.dev/speaking) about distributed systems and open source communities. When I'm away from the keyboard, I'm usually brewing coffee or looking for [another keyboard](https://nabarun.dev/setup/keyboards/).
+- Distributed systems, Kubernetes internals, and control planes
+- Workload conformance, scalability, and operational resilience
+- Open source governance, contributor experience, and sustainability
+- Go and Python
 
-[Website](https://nabarun.dev/) · [Timeline](https://nabarun.dev/about) · [Writing](https://nabarun.dev/posts) · [Homelab](https://nabarun.dev/setup) · [Contact](https://nabarun.dev/contact) · he/him
+### Beyond code
+
+I occasionally [speak at conferences](https://nabarun.dev/speaking), tinker with my [homelab](https://nabarun.dev/setup), obsess over [mechanical keyboards](https://nabarun.dev/setup/keyboards/), and spend an unreasonable amount of time brewing coffee.
+
+**[Website](https://nabarun.dev) · [Timeline](https://nabarun.dev/about) · [Writing](https://nabarun.dev/posts) · [Speaking](https://nabarun.dev/speaking) · [Contact](https://nabarun.dev/contact)**
